@@ -1,0 +1,1297 @@
+{
+  "run": {
+    "id": "2026-12-29T04-41-27+00-00",
+    "at": "2026-12-29T04:41:27+00:00",
+    "new_items": 0,
+    "verified_items": 169,
+    "reviewed_issue_records": 110,
+    "fresh_issue_checks": 0,
+    "live_collector_records": 59,
+    "source_ok": 4,
+    "source_partial": 4,
+    "source_failed": 0,
+    "outcome": "success",
+    "environment": "GitHub Actions",
+    "cloud_verified": true
+  },
+  "sources": [
+    {
+      "id": "mlky",
+      "name": "马克思主义理论学科研究",
+      "home": "https://mlky.cbpt.cnki.net/portal",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2026-12-29T04:41:27+00:00",
+      "errors": [],
+      "http_successes": 14,
+      "items": 12,
+      "fields": [
+        "authors",
+        "date_note",
+        "date_precision",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "issue_number",
+        "issue_year",
+        "journal",
+        "journal_tier",
+        "keyword_note",
+        "keywords",
+        "kind",
+        "last_verified",
+        "pages",
+        "publication_date",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "topics",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date",
+        "work_id"
+      ],
+      "robots": {
+        "checked_at": "2026-12-29T04:41:27+00:00",
+        "url": "https://mlky.cbpt.cnki.net/robots.txt",
+        "allowed": true,
+        "status": "200_non_robots_response",
+        "note": "响应不是有效robots指令；不是转载许可。仅低频公开元数据索引。"
+      },
+      "list_pages": 2,
+      "pagination_truncated": false,
+      "status": "ok",
+      "last_success": "2026-12-29T04:41:27+00:00"
+    },
+    {
+      "id": "socialism",
+      "name": "社会主义研究",
+      "home": "https://socialismstudies.ccnu.edu.cn/",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2026-12-29T04:41:27+00:00",
+      "errors": [
+        {
+          "error": "待处理链接超过本轮上限；未据此宣称完整收录"
+        },
+        {
+          "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2504&fid=69",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2473&fid=69",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2464&fid=69",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        }
+      ],
+      "http_successes": 16,
+      "items": 12,
+      "fields": [
+        "authors",
+        "date_note",
+        "date_precision",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "issue_number",
+        "issue_year",
+        "journal",
+        "journal_tier",
+        "keywords",
+        "kind",
+        "last_verified",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "topics",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date",
+        "work_id"
+      ],
+      "robots": {
+        "checked_at": "2026-12-29T04:42:13+00:00",
+        "url": "https://socialismstudies.ccnu.edu.cn/robots.txt",
+        "allowed": true,
+        "status": "404"
+      },
+      "list_pages": 1,
+      "pagination_truncated": false,
+      "status": "partial",
+      "last_success": "2026-12-29T04:41:27+00:00"
+    },
+    {
+      "id": "snnu",
+      "name": "陕西师范大学马克思主义学院",
+      "home": "https://marxism.snnu.edu.cn/",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2026-12-29T04:41:27+00:00",
+      "errors": [
+        {
+          "error": "待处理链接超过本轮上限；未据此宣称完整收录"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/info/1056/6121.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/info/1056/6084.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/info/1056/3181.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        }
+      ],
+      "http_successes": 25,
+      "items": 19,
+      "fields": [
+        "authors",
+        "date_note",
+        "date_precision",
+        "enrollment_year",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "issue_number",
+        "issue_year",
+        "journal",
+        "journal_tier",
+        "kind",
+        "last_verified",
+        "reprints",
+        "scope_0305",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "topics",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date",
+        "work_id"
+      ],
+      "robots": {
+        "checked_at": "2026-12-29T04:42:53+00:00",
+        "url": "https://marxism.snnu.edu.cn/robots.txt",
+        "allowed": true,
+        "status": "404"
+      },
+      "list_pages": 3,
+      "pagination_truncated": false,
+      "status": "partial",
+      "last_success": "2026-12-29T04:41:27+00:00"
+    },
+    {
+      "id": "ccnu",
+      "name": "华中师范大学马克思主义学院",
+      "home": "https://marx.ccnu.edu.cn/",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2026-12-29T04:41:27+00:00",
+      "errors": [
+        {
+          "error": "待处理链接超过本轮上限；未据此宣称完整收录"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16793.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16794.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16795.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16796.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16799.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16801.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        }
+      ],
+      "http_successes": 25,
+      "items": 16,
+      "fields": [
+        "date_note",
+        "enrollment_year",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "kind",
+        "last_verified",
+        "scope_0305",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "topics",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date"
+      ],
+      "robots": {
+        "checked_at": "2026-12-29T04:43:26+00:00",
+        "url": "https://marx.ccnu.edu.cn/robots.txt",
+        "allowed": true,
+        "status": "404"
+      },
+      "list_pages": 3,
+      "pagination_truncated": false,
+      "status": "partial",
+      "last_success": "2026-12-29T04:41:27+00:00"
+    },
+    {
+      "id": "history",
+      "name": "中共党史研究",
+      "home": "https://www.dswxyjy.org.cn/n1/2026/0923/c222844-40804294.html",
+      "tier": 2,
+      "status": "reviewed",
+      "items": 12,
+      "checked_at": "2026-12-24T03:25:27+00:00",
+      "errors": [],
+      "update_mode": "目录图需逐期复核，新期不会自动目读",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2026-12-24T03:25:27+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    },
+    {
+      "id": "gxsj",
+      "name": "思想理论教育导刊",
+      "home": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "tier": 2,
+      "status": "partial",
+      "items": 38,
+      "checked_at": "2026-12-24T03:25:27+00:00",
+      "errors": [
+        {
+          "error": "完整目录与已核验期次不一致；保留已有记录，待查漏"
+        }
+      ],
+      "update_mode": "已核期次可重复校验；新期经核验后纳入",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2026-12-24T03:25:27+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    },
+    {
+      "id": "reality",
+      "name": "马克思主义与现实",
+      "home": "https://www.dswxyjy.org.cn/n1/2026/0827/c428207-40787288.html",
+      "tier": 1,
+      "status": "reviewed",
+      "items": 70,
+      "checked_at": "2026-12-24T03:25:27+00:00",
+      "errors": [],
+      "update_mode": "目录图需逐期复核，新期不会自动目读",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2026-12-24T03:25:27+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    },
+    {
+      "id": "mkszy",
+      "name": "马克思主义研究",
+      "home": "https://mkszyyj.ajcass.com/Magazine/GetIssueContentList?year=2026&issue=8",
+      "tier": 1,
+      "status": "reviewed",
+      "items": 12,
+      "checked_at": "2026-12-24T03:25:27+00:00",
+      "errors": [],
+      "update_mode": "已核期次可重复校验；新期经核验后纳入",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2026-12-24T03:25:27+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    }
+  ],
+  "http": [
+    {
+      "url": "https://mlky.cbpt.cnki.net/robots.txt",
+      "checked_at": "2026-12-29T04:41:27+00:00",
+      "status": 200,
+      "bytes": 96,
+      "sha256": "ccb90812d8ece22365ce83e876a9a91610403c47408cec2bcd617f24a3807948",
+      "final_url": "https://mlky.cbpt.cnki.net/robots.txt"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "checked_at": "2026-12-29T04:41:29+00:00",
+      "status": 200,
+      "bytes": 103704,
+      "sha256": "bfe849d558d2704f3841580f483620ca77de7da1448101bfa2db637c4cc3f3ed",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=78af8d98-94a2-44a8-ae21-7f28b830867a&issueId=a5961e24-16f4-473d-87a7-49860a571a13&year=2026&issue=08",
+      "checked_at": "2026-12-29T04:41:32+00:00",
+      "status": 200,
+      "bytes": 79136,
+      "sha256": "9a603be9ab0f1c35421b455a6ede52cc4ee95c31d31c8fa569374cb8d8e1729a",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=78af8d98-94a2-44a8-ae21-7f28b830867a&issueId=a5961e24-16f4-473d-87a7-49860a571a13&year=2026&issue=08"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/robots.txt",
+      "checked_at": "2026-12-29T04:41:34+00:00",
+      "status": 200,
+      "bytes": 96,
+      "sha256": "ccb90812d8ece22365ce83e876a9a91610403c47408cec2bcd617f24a3807948",
+      "final_url": "https://gxsj.cbpt.cnki.net/robots.txt"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "checked_at": "2026-12-29T04:41:36+00:00",
+      "status": 200,
+      "bytes": 92596,
+      "sha256": "19ae339ac91eb729e7df1f73f07cf750a2cd9abfcc4c3cbf9263fdd07d9110b4",
+      "final_url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=5a94e3e5-1ef7-4871-b7fb-9775c979bdad&issueId=aa048fdd-f7c3-4022-a68f-7202b64a9b12&year=2026&issue=08",
+      "checked_at": "2026-12-29T04:41:38+00:00",
+      "status": 200,
+      "bytes": 91383,
+      "sha256": "05252d3237bf357202b421d758a09f45abf2ae07822fc017c415a6f5fb97dc14",
+      "final_url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=5a94e3e5-1ef7-4871-b7fb-9775c979bdad&issueId=aa048fdd-f7c3-4022-a68f-7202b64a9b12&year=2026&issue=08"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "checked_at": "2026-12-29T04:41:41+00:00",
+      "status": 200,
+      "bytes": 103704,
+      "sha256": "4862b59e2016e826eb0d91da6810c142376637ae41caf1d8042bbb62422f08d4",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=78af8d98-94a2-44a8-ae21-7f28b830867a&issueId=b8336c30-5256-4cb1-8e2a-082d55f76227&year=2026&issue=10",
+      "checked_at": "2026-12-29T04:41:43+00:00",
+      "status": 200,
+      "bytes": 78809,
+      "sha256": "6ac6c541fd383ea7b4672f9836e4b8745ec72f1231a48dc52d08c6946f7af21a",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=78af8d98-94a2-44a8-ae21-7f28b830867a&issueId=b8336c30-5256-4cb1-8e2a-082d55f76227&year=2026&issue=10"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/4dc51d67f3339f7e09b2ccdeac680723",
+      "checked_at": "2026-12-29T04:41:45+00:00",
+      "status": 200,
+      "bytes": 106222,
+      "sha256": "7b3ad3cc9d5fe99d3153669ead6832cc94b1277007094b3536a5466504b8dd8f",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/4dc51d67f3339f7e09b2ccdeac680723"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/f02ed7fbb5f5cc8e2cdad3c3045c1df1",
+      "checked_at": "2026-12-29T04:41:47+00:00",
+      "status": 200,
+      "bytes": 105938,
+      "sha256": "3b564f5f1d5f0fb506ec3750993f1c1c638ccc333c271b41bc03c2b235c377a3",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/f02ed7fbb5f5cc8e2cdad3c3045c1df1"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/0136d49e0dcf7b6bdbb3e472ef5e6fa1",
+      "checked_at": "2026-12-29T04:41:50+00:00",
+      "status": 200,
+      "bytes": 105647,
+      "sha256": "8b8db40fe3b374c799e27e9a996d1aa5e986ef7ac9b3959fd436111099dfdd44",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/0136d49e0dcf7b6bdbb3e472ef5e6fa1"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/bddd5974f141c44f7da277d4730a6d04",
+      "checked_at": "2026-12-29T04:41:52+00:00",
+      "status": 200,
+      "bytes": 106076,
+      "sha256": "558dab4c11ff88289e81c3cb99a22564fd4ec87c1e57e3f096555c82e2cb0cd7",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/bddd5974f141c44f7da277d4730a6d04"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/00618de975f3495a22fa0269df1388e2",
+      "checked_at": "2026-12-29T04:41:55+00:00",
+      "status": 200,
+      "bytes": 105704,
+      "sha256": "f926e48a3259d5a4c1bbdde64f4e0117eb2627ceec15a774c3ed046d87526c29",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/00618de975f3495a22fa0269df1388e2"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/63dc5dcac55b8eb6086478fbf8030b71",
+      "checked_at": "2026-12-29T04:41:57+00:00",
+      "status": 200,
+      "bytes": 106251,
+      "sha256": "2b1d4779cbe9f57b52d9b0b75c80d57d32f2dbfa8adeb941afaf1fea832bcfe5",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/63dc5dcac55b8eb6086478fbf8030b71"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/e4c9ab5c3ce3175a747b28b20d8fa6c4",
+      "checked_at": "2026-12-29T04:41:59+00:00",
+      "status": 200,
+      "bytes": 107114,
+      "sha256": "4cc0cabffe80fd56845671873f21475ea1b502ee6845d88cd0b7ee6f8dda7ddf",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/e4c9ab5c3ce3175a747b28b20d8fa6c4"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/0385f79d79b04c47f68b5b0c7c8ffef8",
+      "checked_at": "2026-12-29T04:42:01+00:00",
+      "status": 200,
+      "bytes": 106925,
+      "sha256": "3488f1cf33b275d1da3a936773e4eb8915f9770cce77b857e9b6f1e50e3f7564",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/0385f79d79b04c47f68b5b0c7c8ffef8"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/3b2b6ebe62b7a2dea58fb0049a7db7f1",
+      "checked_at": "2026-12-29T04:42:04+00:00",
+      "status": 200,
+      "bytes": 104079,
+      "sha256": "a2296c4b1ef09335722386dfbcc14ab76a0801fdc3ca3360390b16d2dcd9aef0",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/3b2b6ebe62b7a2dea58fb0049a7db7f1"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/5fc38953c129b0142601121ebd998cd9",
+      "checked_at": "2026-12-29T04:42:06+00:00",
+      "status": 200,
+      "bytes": 103519,
+      "sha256": "49164ae46f24d1eff570ebded2c99200858f649072d56ea00bd4aaf6f29cef33",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/5fc38953c129b0142601121ebd998cd9"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/afbe077ef36f9d64d561f97b781a6ae0",
+      "checked_at": "2026-12-29T04:42:09+00:00",
+      "status": 200,
+      "bytes": 104576,
+      "sha256": "378fd760cbe3a6df90cb00ea22631fd874afd82443930cfa753afb6894408105",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/afbe077ef36f9d64d561f97b781a6ae0"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/575ed382aa5950e08861804bdf6a8561",
+      "checked_at": "2026-12-29T04:42:11+00:00",
+      "status": 200,
+      "bytes": 104357,
+      "sha256": "6111c815f1bda624081d782e0704bf41d078020b0efb2cac7b149801b8c0a751",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/575ed382aa5950e08861804bdf6a8561"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/robots.txt",
+      "checked_at": "2026-12-29T04:42:13+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/",
+      "checked_at": "2026-12-29T04:42:16+00:00",
+      "status": 200,
+      "bytes": 45584,
+      "sha256": "a8d09e826660e70afdea0cbcff0b0f1373f3d820a69325ddc09aee72c7b2f275",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2504&fid=69",
+      "checked_at": "2026-12-29T04:42:19+00:00",
+      "status": 200,
+      "bytes": 18374,
+      "sha256": "68ecc8a434b0a5c7183ddd457cce6135392805e456363f6421a5a6b9729636d2",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2504&fid=69"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2473&fid=69",
+      "checked_at": "2026-12-29T04:42:21+00:00",
+      "status": 200,
+      "bytes": 27293,
+      "sha256": "74b9527beeeb364e3621b776ddb5766364e76dfa770b8f528a2ea1e311bd2a6f",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2473&fid=69"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2464&fid=69",
+      "checked_at": "2026-12-29T04:42:24+00:00",
+      "status": 200,
+      "bytes": 23934,
+      "sha256": "98515649e3fe4de7fc230e03c95dd8c3926d6f8aea7e5dec336f206d00c46995",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?aid=2464&fid=69"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2509",
+      "checked_at": "2026-12-29T04:42:27+00:00",
+      "status": 200,
+      "bytes": 14664,
+      "sha256": "a649ff373e218fafd457dadba5c9a9677accbce82e122516b7b705b60bbda4dd",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2509"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2508",
+      "checked_at": "2026-12-29T04:42:28+00:00",
+      "status": 200,
+      "bytes": 14655,
+      "sha256": "d8e18ba74dd9d241754323f8774db2ebaf94ab645448b1692196044847e168d5",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2508"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2507",
+      "checked_at": "2026-12-29T04:42:31+00:00",
+      "status": 200,
+      "bytes": 14377,
+      "sha256": "57e1aff85998d1606fdba2af810c7e6e754ce3448e8cbbbd6a4504999e8d25c1",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2507"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2506",
+      "checked_at": "2026-12-29T04:42:33+00:00",
+      "status": 200,
+      "bytes": 14555,
+      "sha256": "7bbb716c3e31885327a8a08f788cbd62121d15f06e830ca5a69ab27219d86ee8",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2506"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2505",
+      "checked_at": "2026-12-29T04:42:36+00:00",
+      "status": 200,
+      "bytes": 14824,
+      "sha256": "880e3e4057e42d6dae2a2dad9c6b7f4d0b9409c67d6c8ecd586bc25bd9cb099e",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2505"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2503",
+      "checked_at": "2026-12-29T04:42:37+00:00",
+      "status": 200,
+      "bytes": 14459,
+      "sha256": "eb3ab77a85330ae22bfaf45e75f6deb8e20352c43ea039eedd83f66394f18949",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2503"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2502",
+      "checked_at": "2026-12-29T04:42:38+00:00",
+      "status": 200,
+      "bytes": 14306,
+      "sha256": "935fa7f23000e16885ea8c72a2db332f7f14d04bd6fa032dda7f49a9ac1a28f7",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2502"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2501",
+      "checked_at": "2026-12-29T04:42:41+00:00",
+      "status": 200,
+      "bytes": 14700,
+      "sha256": "c8e6d4cb06a92d676ed9f1bc8d6b7f240fac4143e1c1a97b46f95c5845bb151c",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2501"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2500",
+      "checked_at": "2026-12-29T04:42:43+00:00",
+      "status": 200,
+      "bytes": 14571,
+      "sha256": "aa930cdbf5b32906d06a2bdebbbce18d76f47faa014e38f24f5e711c1a688fa9",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=70&id=2500"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=71&id=2515",
+      "checked_at": "2026-12-29T04:42:46+00:00",
+      "status": 200,
+      "bytes": 48382,
+      "sha256": "3493eba22333804f4251f409bdbd1a72c9572285fa847e351ed5bae772370feb",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=71&id=2515"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=71&id=2514",
+      "checked_at": "2026-12-29T04:42:49+00:00",
+      "status": 200,
+      "bytes": 48203,
+      "sha256": "a2ae477820cdb29b81619639f1eaad700f6c3417c94436152080a000fde762d4",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=71&id=2514"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=71&id=2474",
+      "checked_at": "2026-12-29T04:42:51+00:00",
+      "status": 200,
+      "bytes": 49899,
+      "sha256": "6ac77d5dd9d4424eb0b8e0726b66fde7e853f8cda88a38b59950a9636bdd160f",
+      "final_url": "https://socialismstudies.ccnu.edu.cn/bencandy.php?fid=71&id=2474"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/robots.txt",
+      "checked_at": "2026-12-29T04:42:53+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/xsyj/kydt.htm",
+      "checked_at": "2026-12-29T04:42:55+00:00",
+      "status": 200,
+      "bytes": 34680,
+      "sha256": "006f7ffd73cca4a2b57b78ab5ad869a93faec02ccf9bb79d7a5d2cb0a7901e7f",
+      "final_url": "https://marxism.snnu.edu.cn/xsyj/kydt.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/zsxx/bss.htm",
+      "checked_at": "2026-12-29T04:42:56+00:00",
+      "status": 200,
+      "bytes": 29698,
+      "sha256": "4856a7974073b31e70096505d17c18a7e810128c50d9c019eb1a94e587942777",
+      "final_url": "https://marxism.snnu.edu.cn/zsxx/bss.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/",
+      "checked_at": "2026-12-29T04:42:57+00:00",
+      "status": 200,
+      "bytes": 68718,
+      "sha256": "3c1b8bf435630260ec00fcacc0a993afe78e072eaef8f3f90c5af7d25c19bde7",
+      "final_url": "https://marxism.snnu.edu.cn/"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16930.htm",
+      "checked_at": "2026-12-29T04:42:59+00:00",
+      "status": 200,
+      "bytes": 28669,
+      "sha256": "0e55e70bce63477abbde8c48841be772a7e245d46da53f2fb94d683d7b6d908b",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16930.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16890.htm",
+      "checked_at": "2026-12-29T04:43:00+00:00",
+      "status": 200,
+      "bytes": 28893,
+      "sha256": "53812dd26de3f11caf1777008cfdc80d1c04289a9154d387219388582c43efa7",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16890.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16880.htm",
+      "checked_at": "2026-12-29T04:43:01+00:00",
+      "status": 200,
+      "bytes": 29131,
+      "sha256": "a200312d6cb8205d3f6a7942ef819ab484dcbed670043d83d6d06d446847887a",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16880.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16870.htm",
+      "checked_at": "2026-12-29T04:43:02+00:00",
+      "status": 200,
+      "bytes": 28815,
+      "sha256": "01298b59be03a387edafc69e30ff48021a5ba157fe6f508969a6da29d6506bd8",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16870.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16860.htm",
+      "checked_at": "2026-12-29T04:43:03+00:00",
+      "status": 200,
+      "bytes": 29043,
+      "sha256": "86630955806b3e26818d1e203be15303d1f0957015b72a1d3078f9d7d7a5231c",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16860.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16770.htm",
+      "checked_at": "2026-12-29T04:43:05+00:00",
+      "status": 200,
+      "bytes": 29107,
+      "sha256": "6f4f732e25d4e940b93e3436e9a1b0acfaceafd9fda585e7363317028661c651",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16770.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16720.htm",
+      "checked_at": "2026-12-29T04:43:06+00:00",
+      "status": 200,
+      "bytes": 29233,
+      "sha256": "b508e6e9dd94d7b5f23895fc50b582294b5d28bd5450075fe41d662444f00d8d",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16720.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16630.htm",
+      "checked_at": "2026-12-29T04:43:07+00:00",
+      "status": 200,
+      "bytes": 29400,
+      "sha256": "9d7d75b0c8b57f675d129a50056fac10cd9aa79a8dfa48e595a46e489e128749",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16630.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16620.htm",
+      "checked_at": "2026-12-29T04:43:08+00:00",
+      "status": 200,
+      "bytes": 29291,
+      "sha256": "e3a48982a95e54f250f8a8679f5719945f0adedea4d18b3cd911969c6c823c45",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16620.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/16610.htm",
+      "checked_at": "2026-12-29T04:43:09+00:00",
+      "status": 200,
+      "bytes": 29117,
+      "sha256": "6bd65b38b6f3226265df83c7ff78365e113c0ca4a17675780ab8fd4fce6ca422",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/16610.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/15880.htm",
+      "checked_at": "2026-12-29T04:43:11+00:00",
+      "status": 200,
+      "bytes": 28846,
+      "sha256": "3cc3bb6129fe585725e031efaddee17131b5e0d0ee08bbd89a2a49100f597573",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/15880.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/15850.htm",
+      "checked_at": "2026-12-29T04:43:12+00:00",
+      "status": 200,
+      "bytes": 28961,
+      "sha256": "7286a9c7b9f7e4264dad12e4e6070e50f5e1af73ce3351999422cd205719ca5c",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/15850.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/15840.htm",
+      "checked_at": "2026-12-29T04:43:13+00:00",
+      "status": 200,
+      "bytes": 28960,
+      "sha256": "43c0cf5be4d3a0dbb04c56ede9fa5f222a19e6510ab418e2ac084223daa5c608",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/15840.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/15830.htm",
+      "checked_at": "2026-12-29T04:43:14+00:00",
+      "status": 200,
+      "bytes": 29231,
+      "sha256": "d7831095144ae154760602354600afc8b716a9820b64af9a304775427fe470dc",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/15830.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1034/15820.htm",
+      "checked_at": "2026-12-29T04:43:15+00:00",
+      "status": 200,
+      "bytes": 29000,
+      "sha256": "b67da7b038b9df6c55e2fac0be909f6ec3933641eb776574cc2243628b0d1a0c",
+      "final_url": "https://marxism.snnu.edu.cn/info/1034/15820.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/6121.htm",
+      "checked_at": "2026-12-29T04:43:17+00:00",
+      "status": 200,
+      "bytes": 32851,
+      "sha256": "219174d20a7f07f3d2fa0caa5cba3270c90c36961e0ed4cdc55b4c569f586709",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/6121.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/6084.htm",
+      "checked_at": "2026-12-29T04:43:18+00:00",
+      "status": 200,
+      "bytes": 77657,
+      "sha256": "9234fd0c9fa280ba1ff9ed7a6c701188085c3248df9c59524c19d16347e4710f",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/6084.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/5067.htm",
+      "checked_at": "2026-12-29T04:43:19+00:00",
+      "status": 200,
+      "bytes": 59586,
+      "sha256": "6678ef1ac64b33c7e0df29f6c6af0596b27853939ef4fd299413cee8d4eb6dfb",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/5067.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/3181.htm",
+      "checked_at": "2026-12-29T04:43:21+00:00",
+      "status": 200,
+      "bytes": 33503,
+      "sha256": "0d615c4319890fcfd92655de6b596dc2bc33a7141c78ae3abe826f32bc1e0161",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/3181.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/3094.htm",
+      "checked_at": "2026-12-29T04:43:22+00:00",
+      "status": 200,
+      "bytes": 34949,
+      "sha256": "f59120b586f7b042fe8e6d27005d0f4a927c2b3d0124418ddad03e3e380e4e11",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/3094.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1061/16910.htm",
+      "checked_at": "2026-12-29T04:43:23+00:00",
+      "status": 200,
+      "bytes": 30739,
+      "sha256": "b6bfbadc501594c048b2979fec0698f537ee226d470120f9a564ffad261e1cf6",
+      "final_url": "https://marxism.snnu.edu.cn/info/1061/16910.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1063/15790.htm",
+      "checked_at": "2026-12-29T04:43:24+00:00",
+      "status": 200,
+      "bytes": 27173,
+      "sha256": "6d5696e3e22f98dafeaa9756eda2195713c20b8bed0591fbbca99d857cae8569",
+      "final_url": "https://marxism.snnu.edu.cn/info/1063/15790.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/robots.txt",
+      "checked_at": "2026-12-29T04:43:26+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/xkxs/xsdt.htm",
+      "checked_at": "2026-12-29T04:43:28+00:00",
+      "status": 200,
+      "bytes": 43281,
+      "sha256": "532643ee4d56fb871d61c568606f784cff30018af88d093b3f67534f28a949e3",
+      "final_url": "https://marx.ccnu.edu.cn/xkxs/xsdt.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/zsjy/zsxx.htm",
+      "checked_at": "2026-12-29T04:43:30+00:00",
+      "status": 200,
+      "bytes": 41505,
+      "sha256": "bde265c1e49709b6eb88de1736ef3ced6c2ea89b4f8775d2671f639ad10fa7f7",
+      "final_url": "https://marx.ccnu.edu.cn/zsjy/zsxx.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/",
+      "checked_at": "2026-12-29T04:43:31+00:00",
+      "status": 200,
+      "bytes": 68682,
+      "sha256": "8b36d00d3ece0835df831757cb1311c839a1dd9571ca2f2dc45a087e4d830bb0",
+      "final_url": "https://marx.ccnu.edu.cn/"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/25366.htm",
+      "checked_at": "2026-12-29T04:43:33+00:00",
+      "status": 200,
+      "bytes": 67099,
+      "sha256": "1a10bbaad8c5d0109f5ee551c954d616503e526f60ff547afc4681e1e1890724",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/25366.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24136.htm",
+      "checked_at": "2026-12-29T04:43:35+00:00",
+      "status": 200,
+      "bytes": 50935,
+      "sha256": "4cf7257cf7641b8458ccf8c7cf3448755e474d2673fd5708dae1ef12aaa63e28",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24136.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24406.htm",
+      "checked_at": "2026-12-29T04:43:37+00:00",
+      "status": 200,
+      "bytes": 45492,
+      "sha256": "6006a1e43fc5d07d08da0a00f403164fc1d980586c7323dd4dd88de0ca5e2b65",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24406.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24386.htm",
+      "checked_at": "2026-12-29T04:43:38+00:00",
+      "status": 200,
+      "bytes": 53758,
+      "sha256": "78514700f63004fc4c8b02f64ba44840f4c1dba14c6adfbcb13ff98231eec57f",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24386.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/23826.htm",
+      "checked_at": "2026-12-29T04:43:40+00:00",
+      "status": 200,
+      "bytes": 60619,
+      "sha256": "291951f40e6f41c486543a2f4ab4b4acd8a913463296a3b3e1b7329ab9f14c35",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/23826.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/23746.htm",
+      "checked_at": "2026-12-29T04:43:42+00:00",
+      "status": 200,
+      "bytes": 79713,
+      "sha256": "9af7e665d6b9825f3b943084053e32a35a4678a0fea839f82f90a3161d214d05",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/23746.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24336.htm",
+      "checked_at": "2026-12-29T04:43:44+00:00",
+      "status": 200,
+      "bytes": 72652,
+      "sha256": "8d6e296217a38b900c2edb8f9c91f88aee7bc59dfca665878f13d37173755c6b",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24336.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24326.htm",
+      "checked_at": "2026-12-29T04:43:45+00:00",
+      "status": 200,
+      "bytes": 44682,
+      "sha256": "e28b26c3fa1d4520ccfb03d095c301527348afade985df677569b17a655d70ec",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24326.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24666.htm",
+      "checked_at": "2026-12-29T04:43:47+00:00",
+      "status": 200,
+      "bytes": 46422,
+      "sha256": "20041dfc7729deb901e3d92802f2a240b2b22e306f5928f6615f44bfe80fa4fc",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24666.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/24656.htm",
+      "checked_at": "2026-12-29T04:43:49+00:00",
+      "status": 200,
+      "bytes": 89374,
+      "sha256": "89e46e677e51c7b46a46ab12c83c105ad45b27010757842d989f2f94d9482662",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/24656.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/22776.htm",
+      "checked_at": "2026-12-29T04:43:51+00:00",
+      "status": 200,
+      "bytes": 53465,
+      "sha256": "a84846c0950d0641cfae364b84b16dfe08ca4e5055bf27056b0b74fa586e4978",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/22776.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1143/22516.htm",
+      "checked_at": "2026-12-29T04:43:52+00:00",
+      "status": 200,
+      "bytes": 47398,
+      "sha256": "45350faeae1194687315251f89bb4400821cb60da127b2441969e5760d75a48a",
+      "final_url": "https://marx.ccnu.edu.cn/info/1143/22516.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16793.htm",
+      "checked_at": "2026-12-29T04:43:54+00:00",
+      "status": 200,
+      "bytes": 39915,
+      "sha256": "ab81cb816cd272117a374851f0d025d3164058f7a77a8a40f519467a70f32138",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16793.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16794.htm",
+      "checked_at": "2026-12-29T04:43:55+00:00",
+      "status": 200,
+      "bytes": 39847,
+      "sha256": "795d850ea2b327fa028187d7fb73665582cf453ec47642eacc489e38b6fb8bed",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16794.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16795.htm",
+      "checked_at": "2026-12-29T04:43:57+00:00",
+      "status": 200,
+      "bytes": 39865,
+      "sha256": "a44e99b1abb095ab1353ed909f659f7c99229eb29c6e14993e1821dadfc9e8c8",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16795.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16796.htm",
+      "checked_at": "2026-12-29T04:43:58+00:00",
+      "status": 200,
+      "bytes": 39658,
+      "sha256": "8d6942399b070cbd835f49ceaefc690c776539333375c1430d29d80b8f26cfeb",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16796.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16798.htm",
+      "checked_at": "2026-12-29T04:44:00+00:00",
+      "status": 200,
+      "bytes": 38196,
+      "sha256": "2c6d1313f2d8dd6e39c52e8a74aac1d6e8d9fa2187b167e2efc7c099c3bebd7e",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16798.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16799.htm",
+      "checked_at": "2026-12-29T04:44:02+00:00",
+      "status": 200,
+      "bytes": 39114,
+      "sha256": "8feab11a07c8be062dda0ab8364c58daf0f691d30321835de4bf6f5bb2deafba",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16799.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16800.htm",
+      "checked_at": "2026-12-29T04:44:03+00:00",
+      "status": 200,
+      "bytes": 37704,
+      "sha256": "5c1edc19e5174f7b3361026e47bb3111955f5bd0a925938c769ea7cd4b4eecb8",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16800.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16801.htm",
+      "checked_at": "2026-12-29T04:44:04+00:00",
+      "status": 200,
+      "bytes": 38221,
+      "sha256": "3ba0913d9a364fea866f0c9ca2c21ca01c1849d55690c4c9c2a05309fc46ac1d",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16801.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/10215.htm",
+      "checked_at": "2026-12-29T04:44:06+00:00",
+      "status": 200,
+      "bytes": 133830,
+      "sha256": "ac01484d92316679bb593b9aecf9acf6cc610f461ccc55efa7a375b76f2a03c6",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/10215.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1024/18896.htm",
+      "checked_at": "2026-12-29T04:44:08+00:00",
+      "status": 200,
+      "bytes": 85949,
+      "sha256": "2642a0b9aed7613b9bae8e63f0b1a3bf09aec6d7dc2920d7e6f63ee3e2429a96",
+      "final_url": "https://marx.ccnu.edu.cn/info/1024/18896.htm"
+    }
+  ],
+  "sample": [
+    {
+      "title": "新时代党的创新理论与马克思主义发展史学科的跃升",
+      "authors": [
+        "顾海良"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 1,
+      "first_seen": "2026-12-29T04:41:27+00:00",
+      "last_verified": "2026-12-24T03:25:27+00:00",
+      "collected_at": "2026-12-29T04:41:27+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2026-12-24T03:25:27+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "37d231d3901ca773",
+      "date_precision": "day",
+      "id": "3799c68fac35c911"
+    },
+    {
+      "title": "中国自主马克思主义基本原理知识体系建构的历史与现实",
+      "authors": [
+        "郝立新"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 11,
+      "first_seen": "2026-12-29T04:41:27+00:00",
+      "last_verified": "2026-12-24T03:25:27+00:00",
+      "collected_at": "2026-12-29T04:41:27+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2026-12-24T03:25:27+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "9b1aba016dd5d1a8",
+      "date_precision": "day",
+      "id": "0e3ffdfbd0b34cc3"
+    },
+    {
+      "title": "回顾与展望：思想政治教育学科20年",
+      "authors": [
+        "骆郁廷"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 20,
+      "first_seen": "2026-12-29T04:41:27+00:00",
+      "last_verified": "2026-12-24T03:25:27+00:00",
+      "collected_at": "2026-12-29T04:41:27+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2026-12-24T03:25:27+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "d8297b23926b47b7",
+      "date_precision": "day",
+      "id": "ebbd29a62dbf0146"
+    },
+    {
+      "title": "国外马克思主义研究与中国马克思主义理论建设",
+      "authors": [
+        "王雨辰"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 29,
+      "first_seen": "2026-12-29T04:41:27+00:00",
+      "last_verified": "2026-12-24T03:25:27+00:00",
+      "collected_at": "2026-12-29T04:41:27+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2026-12-24T03:25:27+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2026-12-24T03:25:27+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "fce3707862e0b371",
+      "date_precision": "day",
+      "id": "88bac7fe8229a676"
+    }
+  ]
+}
