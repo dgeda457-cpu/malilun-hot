@@ -1,5 +1,107 @@
 [
   {
+    "date": "2027-01-02",
+    "timezone": "UTC",
+    "generated_at": "2027-01-02T03:31:34+00:00",
+    "title": "马理论日报",
+    "initial_import": false,
+    "item_ids": [
+      "787c05407d961fcb",
+      "348d8bd05e63de23",
+      "23f019c154ddd947",
+      "1923dfd3582d6d63",
+      "13c32ebb9a0e205c"
+    ],
+    "note": "按本站首次发现时间编排，含历史文献首次收录；不将其称为当日发表成果。无新资料时明确显示空刊；全部来源失败时不生成新一期。",
+    "new_publications": [],
+    "ranking_90": [
+      {
+        "topic_id": "fundamentals",
+        "name": "马克思主义基本原理与经典著作",
+        "work_count": 5,
+        "source_count": 1,
+        "sources": [
+          "马克思主义理论学科研究"
+        ],
+        "latest": "2026-11-15",
+        "item_ids": [
+          "348d8bd05e63de23",
+          "23f019c154ddd947",
+          "b1200adb4a50d20e",
+          "6c8fe5cb3a88ca9d",
+          "5a00973325516b4e"
+        ],
+        "sparse": true
+      },
+      {
+        "topic_id": "party",
+        "name": "党史党建与自我革命",
+        "work_count": 5,
+        "source_count": 1,
+        "sources": [
+          "马克思主义理论学科研究"
+        ],
+        "latest": "2026-11-15",
+        "item_ids": [
+          "13c32ebb9a0e205c",
+          "d886968df75713bf",
+          "b1200adb4a50d20e",
+          "4a918fca23087da3",
+          "362b598ce7b0a5f1"
+        ],
+        "sparse": true
+      },
+      {
+        "topic_id": "theory",
+        "name": "党的创新理论",
+        "work_count": 5,
+        "source_count": 1,
+        "sources": [
+          "马克思主义理论学科研究"
+        ],
+        "latest": "2026-10-15",
+        "item_ids": [
+          "da78951e0fb89d33",
+          "d886968df75713bf",
+          "b761ed73ec5087e1",
+          "b1200adb4a50d20e",
+          "4a918fca23087da3"
+        ],
+        "sparse": true
+      },
+      {
+        "topic_id": "sinicization",
+        "name": "马克思主义中国化时代化",
+        "work_count": 2,
+        "source_count": 1,
+        "sources": [
+          "马克思主义理论学科研究"
+        ],
+        "latest": "2026-11-15",
+        "item_ids": [
+          "787c05407d961fcb",
+          "5a00973325516b4e"
+        ],
+        "sparse": true
+      },
+      {
+        "topic_id": "education",
+        "name": "思想政治教育",
+        "work_count": 2,
+        "source_count": 1,
+        "sources": [
+          "马克思主义理论学科研究"
+        ],
+        "latest": "2026-11-15",
+        "item_ids": [
+          "1923dfd3582d6d63",
+          "6aaea58d3b017460"
+        ],
+        "sparse": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "timezone": "UTC",
     "generated_at": "2026-12-30T03:33:37+00:00",

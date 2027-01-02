@@ -1,0 +1,958 @@
+{
+  "run": {
+    "id": "2027-01-02T03-31-34+00-00",
+    "at": "2027-01-02T03:31:34+00:00",
+    "new_items": 5,
+    "verified_items": 92,
+    "reviewed_issue_records": 82,
+    "fresh_issue_checks": 4,
+    "live_collector_records": 10,
+    "source_ok": 2,
+    "source_partial": 5,
+    "source_failed": 1,
+    "outcome": "success",
+    "environment": "GitHub Actions",
+    "cloud_verified": true
+  },
+  "sources": [
+    {
+      "id": "mlky",
+      "name": "马克思主义理论学科研究",
+      "home": "https://mlky.cbpt.cnki.net/portal",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "errors": [
+        {
+          "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=78af8d98-94a2-44a8-ae21-7f28b830867a&issueId=3cfe0316-f4c1-421f-a3bb-fb7eef25016a&year=2026&issue=11",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/62a185d87af22e56c74aca7913f7c5ac",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/2196a2fea66ffb58a1a27bd18fdd387a",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/3b74994f85fbecc0d74c692e458bb721",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/62bf18429b67c25879fa5f0df0a10461",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/19f23ab1ad361be3d76a9446ea754c19",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "http_successes": 6,
+      "items": 5,
+      "fields": [
+        "authors",
+        "date_note",
+        "date_precision",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "issue_number",
+        "issue_year",
+        "journal",
+        "journal_tier",
+        "keyword_note",
+        "keywords",
+        "kind",
+        "last_verified",
+        "pages",
+        "publication_date",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "topics",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date",
+        "work_id"
+      ],
+      "robots": {
+        "checked_at": "2027-01-02T03:31:52+00:00",
+        "url": "https://mlky.cbpt.cnki.net/robots.txt",
+        "allowed": true,
+        "status": "200_non_robots_response",
+        "note": "响应不是有效robots指令；不是转载许可。仅低频公开元数据索引。"
+      },
+      "list_pages": 2,
+      "pagination_truncated": false,
+      "status": "partial",
+      "last_success": "2027-01-02T03:31:34+00:00"
+    },
+    {
+      "id": "socialism",
+      "name": "社会主义研究",
+      "home": "https://socialismstudies.ccnu.edu.cn/",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "errors": [
+        {
+          "url": "https://socialismstudies.ccnu.edu.cn/",
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "http_successes": 0,
+      "items": 0,
+      "fields": [],
+      "robots": {
+        "checked_at": "2027-01-02T03:35:01+00:00",
+        "url": "https://socialismstudies.ccnu.edu.cn/robots.txt",
+        "allowed": true,
+        "status": "404"
+      },
+      "list_pages": 1,
+      "pagination_truncated": false,
+      "status": "failed",
+      "last_success": "2026-12-30T03:33:37+00:00"
+    },
+    {
+      "id": "snnu",
+      "name": "陕西师范大学马克思主义学院",
+      "home": "https://marxism.snnu.edu.cn/",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "errors": [
+        {
+          "url": "https://marxism.snnu.edu.cn/xsyj/kydt.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/info/1056/6121.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/info/1056/6084.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marxism.snnu.edu.cn/info/1056/3181.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        }
+      ],
+      "http_successes": 4,
+      "items": 2,
+      "fields": [
+        "date_note",
+        "enrollment_year",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "kind",
+        "last_verified",
+        "scope_0305",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date"
+      ],
+      "robots": {
+        "checked_at": "2027-01-02T03:35:21+00:00",
+        "url": "https://marxism.snnu.edu.cn/robots.txt",
+        "allowed": true,
+        "status": "404"
+      },
+      "list_pages": 3,
+      "pagination_truncated": false,
+      "status": "partial",
+      "last_success": "2027-01-02T03:31:34+00:00"
+    },
+    {
+      "id": "ccnu",
+      "name": "华中师范大学马克思主义学院",
+      "home": "https://marx.ccnu.edu.cn/",
+      "rights": "仅索引公开事实性题录及原文链接；不复制摘要或正文，不绕过robots和访问限制。未据此宣称获得全库或全文批量授权。",
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "errors": [
+        {
+          "url": "https://marx.ccnu.edu.cn/xkxs/xsdt.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16793.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16794.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16795.htm",
+          "error": "未提取到符合学术/招生范围的完整字段；未入库"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16796.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16799.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://marx.ccnu.edu.cn/info/1275/16801.htm",
+          "error": "<urlopen error [Errno 101] Network is unreachable>"
+        }
+      ],
+      "http_successes": 6,
+      "items": 3,
+      "fields": [
+        "date_note",
+        "enrollment_year",
+        "evidence_level",
+        "first_seen",
+        "id",
+        "kind",
+        "last_verified",
+        "scope_0305",
+        "source_id",
+        "source_kind",
+        "source_name",
+        "title",
+        "topic_basis",
+        "url",
+        "verification",
+        "verification_note",
+        "verified_urls",
+        "web_date"
+      ],
+      "robots": {
+        "checked_at": "2027-01-02T03:36:40+00:00",
+        "url": "https://marx.ccnu.edu.cn/robots.txt",
+        "allowed": true,
+        "status": "404"
+      },
+      "list_pages": 3,
+      "pagination_truncated": false,
+      "status": "partial",
+      "last_success": "2027-01-02T03:31:34+00:00"
+    },
+    {
+      "id": "history",
+      "name": "中共党史研究",
+      "home": "https://www.dswxyjy.org.cn/n1/2026/0923/c222844-40804294.html",
+      "tier": 2,
+      "status": "reviewed",
+      "items": 12,
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "errors": [],
+      "update_mode": "目录图需逐期复核，新期不会自动目读",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2027-01-02T03:31:34+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    },
+    {
+      "id": "gxsj",
+      "name": "思想理论教育导刊",
+      "home": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "tier": 2,
+      "status": "partial",
+      "items": 38,
+      "checked_at": "2026-12-24T03:25:27+00:00",
+      "errors": [
+        {
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "error": "<urlopen error timed out>"
+        }
+      ],
+      "update_mode": "已核期次可重复校验；新期经核验后纳入",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2026-12-24T03:25:27+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    },
+    {
+      "id": "reality",
+      "name": "马克思主义与现实",
+      "home": "https://www.dswxyjy.org.cn/n1/2026/0827/c428207-40787288.html",
+      "tier": 1,
+      "status": "reviewed",
+      "items": 70,
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "errors": [],
+      "update_mode": "目录图需逐期复核，新期不会自动目读",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2027-01-02T03:31:34+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    },
+    {
+      "id": "mkszy",
+      "name": "马克思主义研究",
+      "home": "https://mkszyyj.ajcass.com/Magazine/GetIssueContentList?year=2026&issue=8",
+      "tier": 1,
+      "status": "partial",
+      "items": 12,
+      "checked_at": "2026-12-24T03:25:27+00:00",
+      "errors": [
+        {
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "update_mode": "已核期次可重复校验；新期经核验后纳入",
+      "rights": "仅著录公开事实性题录并链接出版方；不复制摘要和正文。未据此宣称获得数据库批量授权。",
+      "fields": [
+        "authors",
+        "issue_year",
+        "issue_number",
+        "publication_date"
+      ],
+      "last_success": "2026-12-24T03:25:27+00:00",
+      "robots": {
+        "status": "各目录请求已分别检查"
+      }
+    }
+  ],
+  "http": [
+    {
+      "url": "https://www.dswxyjy.org.cn/robots.txt",
+      "checked_at": "2027-01-02T03:31:34+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+      "checked_at": "2027-01-02T03:31:37+00:00",
+      "status": 200,
+      "bytes": 426140,
+      "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+      "checked_at": "2027-01-02T03:31:39+00:00",
+      "status": 200,
+      "bytes": 555518,
+      "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0618/MAIN1781764903710A0V7T7YJ0E.png",
+      "checked_at": "2027-01-02T03:31:41+00:00",
+      "status": 200,
+      "bytes": 157429,
+      "sha256": "2cf3879104784e3af42356361683fc4616acdabdff09c0ee62e7355ac3de4dad",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0618/MAIN1781764903710A0V7T7YJ0E.png"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0618/MAIN1781764884468FRXB8UXB5K.png",
+      "checked_at": "2027-01-02T03:31:42+00:00",
+      "status": 200,
+      "bytes": 124137,
+      "sha256": "c4f9a2492104c7e01b0e0dc8c27a1dc295bf79caf1d811e1cb25b84edb268cf1",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0618/MAIN1781764884468FRXB8UXB5K.png"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0829/MAIN17879795327303LX9PXBWYC.jpg",
+      "checked_at": "2027-01-02T03:31:43+00:00",
+      "status": 200,
+      "bytes": 753104,
+      "sha256": "85ee5aa32139841dd900b25d9e9c40803d073034014a0a8c21098595bf0b33df",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0829/MAIN17879795327303LX9PXBWYC.jpg"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0829/MAIN1787979511195Q42J0ALBR0.jpg",
+      "checked_at": "2027-01-02T03:31:49+00:00",
+      "status": 200,
+      "bytes": 604839,
+      "sha256": "8e2597634340b43f8381e4070eb58ea40e3bb75440ad24e61d8a1726c0d63919",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0829/MAIN1787979511195Q42J0ALBR0.jpg"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/robots.txt",
+      "checked_at": "2027-01-02T03:31:52+00:00",
+      "status": 200,
+      "bytes": 95,
+      "sha256": "42e94d8c1483287ca48353aeca9c22e4b3453ecb559bc3a6bab3480ac833a21f",
+      "final_url": "https://mlky.cbpt.cnki.net/robots.txt"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "checked_at": "2027-01-02T03:31:53+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mkszyyj.ajcass.com/robots.txt",
+      "checked_at": "2027-01-02T03:32:11+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://mkszyyj.ajcass.com/Magazine/GetIssueContentList?year=2026&issue=8",
+      "checked_at": "2027-01-02T03:32:12+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0923/MAIN1790130115387ZJY1XBBM3U.jpg",
+      "checked_at": "2027-01-02T03:32:14+00:00",
+      "status": 200,
+      "bytes": 458836,
+      "sha256": "b6f7335cbd32cf5c0d9521c732e58372f911e9b28722c8274f65ce5405633b80",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0923/MAIN1790130115387ZJY1XBBM3U.jpg"
+    },
+    {
+      "url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0923/MAIN1790130101626HNF23Z4ERW.jpg",
+      "checked_at": "2027-01-02T03:32:16+00:00",
+      "status": 200,
+      "bytes": 435171,
+      "sha256": "f95d198153905e9ba3b869c57397c8aa8e2e0c891fb99e3f023c148ac170d6d1",
+      "final_url": "https://www.dswxyjy.org.cn/NMediaFile/2026/0923/MAIN1790130101626HNF23Z4ERW.jpg"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/robots.txt",
+      "checked_at": "2027-01-02T03:32:18+00:00",
+      "status": 200,
+      "bytes": 95,
+      "sha256": "42e94d8c1483287ca48353aeca9c22e4b3453ecb559bc3a6bab3480ac833a21f",
+      "final_url": "https://gxsj.cbpt.cnki.net/robots.txt"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=1&yearId=5a94e3e5-1ef7-4871-b7fb-9775c979bdad&issueId=641bc870-951d-4067-947d-dca1ad8daa95&year=2026&issue=03",
+      "checked_at": "2027-01-02T03:32:19+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "checked_at": "2027-01-02T03:32:38+00:00",
+      "status": 200,
+      "bytes": 92597,
+      "sha256": "a0433700f1f58e9ad75b454628014a2835af9b1d11c51cd0303579b53692147c",
+      "final_url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi"
+    },
+    {
+      "url": "https://gxsj.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=5a94e3e5-1ef7-4871-b7fb-9775c979bdad&issueId=aa048fdd-f7c3-4022-a68f-7202b64a9b12&year=2026&issue=08",
+      "checked_at": "2027-01-02T03:32:40+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi",
+      "checked_at": "2027-01-02T03:32:58+00:00",
+      "status": 200,
+      "bytes": 102877,
+      "sha256": "531ddee50c7b128455f39a99926070b3169fe79ca74b77f73d44d45838dca60a",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paperPage_list?pageNum=2&yearId=78af8d98-94a2-44a8-ae21-7f28b830867a&issueId=3cfe0316-f4c1-421f-a3bb-fb7eef25016a&year=2026&issue=11",
+      "checked_at": "2027-01-02T03:33:00+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/57dde7522eb618ea93d2c565607a9dbd",
+      "checked_at": "2027-01-02T03:33:18+00:00",
+      "status": 200,
+      "bytes": 104089,
+      "sha256": "a0de5d9a90b01acd39b365a9e78c009f83a305db0118ab30b506fcbd1fa07361",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/57dde7522eb618ea93d2c565607a9dbd"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/62a185d87af22e56c74aca7913f7c5ac",
+      "checked_at": "2027-01-02T03:33:20+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/207b2639548fbeca42bcecf404ef7b24",
+      "checked_at": "2027-01-02T03:33:39+00:00",
+      "status": 200,
+      "bytes": 104704,
+      "sha256": "c74e3f10b59cc916051e92b66ed7fd33391af75fc7e198cae460a31df26df90f",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/207b2639548fbeca42bcecf404ef7b24"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/2196a2fea66ffb58a1a27bd18fdd387a",
+      "checked_at": "2027-01-02T03:33:41+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/1a62f77610a78983fee190b21c49d313",
+      "checked_at": "2027-01-02T03:33:59+00:00",
+      "status": 200,
+      "bytes": 106074,
+      "sha256": "6b6b93cad8d1728bb4d216b401ced75c3b121b13c442f2a833d5ee3d25addfaa",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/1a62f77610a78983fee190b21c49d313"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/3b74994f85fbecc0d74c692e458bb721",
+      "checked_at": "2027-01-02T03:34:01+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/57e0c5c608a54ea46e20d4ab7da75463",
+      "checked_at": "2027-01-02T03:34:20+00:00",
+      "status": 200,
+      "bytes": 103517,
+      "sha256": "4e0bb2ca48614ed078062b6bfb6527b7465288913d6141448f07723271363bed",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/57e0c5c608a54ea46e20d4ab7da75463"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/62bf18429b67c25879fa5f0df0a10461",
+      "checked_at": "2027-01-02T03:34:22+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/ad3841c8c1e470f5dc998149d7c324fc",
+      "checked_at": "2027-01-02T03:34:40+00:00",
+      "status": 200,
+      "bytes": 105771,
+      "sha256": "a1569246420e1719f7c13e171900badfd7b77b6b0c84d3396a072eadcfe31fde",
+      "final_url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/ad3841c8c1e470f5dc998149d7c324fc"
+    },
+    {
+      "url": "https://mlky.cbpt.cnki.net/portal/journal/portal/client/paper/19f23ab1ad361be3d76a9446ea754c19",
+      "checked_at": "2027-01-02T03:34:42+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/robots.txt",
+      "checked_at": "2027-01-02T03:35:01+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://socialismstudies.ccnu.edu.cn/",
+      "checked_at": "2027-01-02T03:35:02+00:00",
+      "status": null,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/robots.txt",
+      "checked_at": "2027-01-02T03:35:21+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/xsyj/kydt.htm",
+      "checked_at": "2027-01-02T03:35:22+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/zsxx/bss.htm",
+      "checked_at": "2027-01-02T03:35:40+00:00",
+      "status": 200,
+      "bytes": 29698,
+      "sha256": "4856a7974073b31e70096505d17c18a7e810128c50d9c019eb1a94e587942777",
+      "final_url": "https://marxism.snnu.edu.cn/zsxx/bss.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/",
+      "checked_at": "2027-01-02T03:35:42+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/6121.htm",
+      "checked_at": "2027-01-02T03:36:00+00:00",
+      "status": 200,
+      "bytes": 32851,
+      "sha256": "219174d20a7f07f3d2fa0caa5cba3270c90c36961e0ed4cdc55b4c569f586709",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/6121.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/6084.htm",
+      "checked_at": "2027-01-02T03:36:01+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/5067.htm",
+      "checked_at": "2027-01-02T03:36:19+00:00",
+      "status": 200,
+      "bytes": 59586,
+      "sha256": "6678ef1ac64b33c7e0df29f6c6af0596b27853939ef4fd299413cee8d4eb6dfb",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/5067.htm"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/3181.htm",
+      "checked_at": "2027-01-02T03:36:20+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marxism.snnu.edu.cn/info/1056/3094.htm",
+      "checked_at": "2027-01-02T03:36:38+00:00",
+      "status": 200,
+      "bytes": 34949,
+      "sha256": "f59120b586f7b042fe8e6d27005d0f4a927c2b3d0124418ddad03e3e380e4e11",
+      "final_url": "https://marxism.snnu.edu.cn/info/1056/3094.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/robots.txt",
+      "checked_at": "2027-01-02T03:36:40+00:00",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/xkxs/xsdt.htm",
+      "checked_at": "2027-01-02T03:36:41+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/zsjy/zsxx.htm",
+      "checked_at": "2027-01-02T03:36:59+00:00",
+      "status": 200,
+      "bytes": 41505,
+      "sha256": "bde265c1e49709b6eb88de1736ef3ced6c2ea89b4f8775d2671f639ad10fa7f7",
+      "final_url": "https://marx.ccnu.edu.cn/zsjy/zsxx.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/",
+      "checked_at": "2027-01-02T03:37:00+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16793.htm",
+      "checked_at": "2027-01-02T03:37:18+00:00",
+      "status": 200,
+      "bytes": 39915,
+      "sha256": "ab81cb816cd272117a374851f0d025d3164058f7a77a8a40f519467a70f32138",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16793.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16794.htm",
+      "checked_at": "2027-01-02T03:37:20+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16795.htm",
+      "checked_at": "2027-01-02T03:37:38+00:00",
+      "status": 200,
+      "bytes": 39865,
+      "sha256": "a44e99b1abb095ab1353ed909f659f7c99229eb29c6e14993e1821dadfc9e8c8",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16795.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16796.htm",
+      "checked_at": "2027-01-02T03:37:39+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16798.htm",
+      "checked_at": "2027-01-02T03:37:57+00:00",
+      "status": 200,
+      "bytes": 38196,
+      "sha256": "2c6d1313f2d8dd6e39c52e8a74aac1d6e8d9fa2187b167e2efc7c099c3bebd7e",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16798.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16799.htm",
+      "checked_at": "2027-01-02T03:37:58+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16800.htm",
+      "checked_at": "2027-01-02T03:38:16+00:00",
+      "status": 200,
+      "bytes": 37704,
+      "sha256": "5c1edc19e5174f7b3361026e47bb3111955f5bd0a925938c769ea7cd4b4eecb8",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/16800.htm"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/16801.htm",
+      "checked_at": "2027-01-02T03:38:17+00:00",
+      "status": null,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://marx.ccnu.edu.cn/info/1275/10215.htm",
+      "checked_at": "2027-01-02T03:38:35+00:00",
+      "status": 200,
+      "bytes": 133830,
+      "sha256": "ac01484d92316679bb593b9aecf9acf6cc610f461ccc55efa7a375b76f2a03c6",
+      "final_url": "https://marx.ccnu.edu.cn/info/1275/10215.htm"
+    }
+  ],
+  "sample": [
+    {
+      "title": "新时代党的创新理论与马克思主义发展史学科的跃升",
+      "authors": [
+        "顾海良"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 1,
+      "first_seen": "2027-01-02T03:31:34+00:00",
+      "last_verified": "2027-01-02T03:31:34+00:00",
+      "collected_at": "2027-01-02T03:31:34+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2027-01-02T03:31:34+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "37d231d3901ca773",
+      "date_precision": "day",
+      "id": "3799c68fac35c911"
+    },
+    {
+      "title": "中国自主马克思主义基本原理知识体系建构的历史与现实",
+      "authors": [
+        "郝立新"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 11,
+      "first_seen": "2027-01-02T03:31:34+00:00",
+      "last_verified": "2027-01-02T03:31:34+00:00",
+      "collected_at": "2027-01-02T03:31:34+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2027-01-02T03:31:34+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "9b1aba016dd5d1a8",
+      "date_precision": "day",
+      "id": "0e3ffdfbd0b34cc3"
+    },
+    {
+      "title": "回顾与展望：思想政治教育学科20年",
+      "authors": [
+        "骆郁廷"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 20,
+      "first_seen": "2027-01-02T03:31:34+00:00",
+      "last_verified": "2027-01-02T03:31:34+00:00",
+      "collected_at": "2027-01-02T03:31:34+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2027-01-02T03:31:34+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "d8297b23926b47b7",
+      "date_precision": "day",
+      "id": "ebbd29a62dbf0146"
+    },
+    {
+      "title": "国外马克思主义研究与中国马克思主义理论建设",
+      "authors": [
+        "王雨辰"
+      ],
+      "journal": "马克思主义与现实",
+      "issue_year": 2025,
+      "issue_number": 4,
+      "kind": "paper",
+      "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+      "publication_date": "2025-07-26",
+      "web_date": null,
+      "network_first_date": null,
+      "doi": null,
+      "keywords": [],
+      "abstract_excerpt": null,
+      "evidence_level": "metadata",
+      "source_kind": "publisher_toc",
+      "source_id": "reality",
+      "source_name": "马克思主义与现实",
+      "pages": null,
+      "page_start": 29,
+      "first_seen": "2027-01-02T03:31:34+00:00",
+      "last_verified": "2027-01-02T03:31:34+00:00",
+      "collected_at": "2027-01-02T03:31:34+00:00",
+      "verified_urls": [
+        "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html"
+      ],
+      "observations": [
+        {
+          "url": "https://www.dswxyjy.org.cn/n1/2025/0809/c428207-40539265.html",
+          "role": "publisher_toc",
+          "checked_at": "2027-01-02T03:31:34+00:00",
+          "method": "目录图目读转录及原图SHA复核",
+          "evidence": [
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713986840RFCU9L7OU1.jpg",
+              "sha256": "faeac4ca4b116cf392ecd13dfba6cf9cb903514673a09cdaec6d15c98906f22e",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            },
+            {
+              "url": "https://www.dswxyjy.org.cn/NMediaFile/2025/0809/MAIN1754713971816FUOWZE7E6X.jpg",
+              "sha256": "844f2007fd04fb732ccd9e39fc5aa8891aa2f5877637fddef4dc9d0c07034477",
+              "checked_at": "2027-01-02T03:31:34+00:00"
+            }
+          ]
+        }
+      ],
+      "verification": "题录已核实",
+      "verification_note": "已核对正式期次目录的题名、作者、年期；未读取论文全文。字段缺失留空。",
+      "date_note": "目录明确标出的出版日；不使用网页日或采集日补填",
+      "reprints": [],
+      "journal_tier": 1,
+      "work_id": "fce3707862e0b371",
+      "date_precision": "day",
+      "id": "88bac7fe8229a676"
+    }
+  ]
+}
